@@ -1,0 +1,1 @@
+![image](https://github.com/bbylicki/KanjiEveryday/assets/130068613/a57ec731-38a4-4d1b-8585-913a45e4cf24)
